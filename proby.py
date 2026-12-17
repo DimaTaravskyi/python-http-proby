@@ -1,6 +1,5 @@
 import requests
 
-# Якщо httpbin.org зависатиме — заміни на "httpbingo.org"
 HOST = "httpbin.org"
 
 print("=== 1. GET з параметрами (params=) ===")
